@@ -1,0 +1,6 @@
+# Bağımlılıklar
+node_modules/
+
+# Cypress Çıktıları
+cypress/videos/
+cypress/screenshots/
