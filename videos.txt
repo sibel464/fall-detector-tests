@@ -1,0 +1,5 @@
+file 'cypress/videos/comment/comment.feature.mp4'
+file 'cypress/videos/project/project.feature.mp4'
+file 'cypress/videos/user/user.feature.mp4'
+file 'cypress/videos/task/task.feature.mp4'
+file 'cypress/videos/team/team.feature.mp4'
